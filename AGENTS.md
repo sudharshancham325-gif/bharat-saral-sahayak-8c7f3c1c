@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- AI answers stream as plain text from the server route src/routes/api/chat.ts via @lovable.dev/ai-gateway (streamResponse); why: the screen renders tokens incrementally without parsing SSE.
+- Voice input uses the browser's Web Speech API (en-IN / hi-IN); why: no upload or billing needed.
