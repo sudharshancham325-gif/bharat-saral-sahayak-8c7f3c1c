@@ -42,7 +42,7 @@ This is general information, not medical or legal advice. For emergencies tell t
                 if (ev.type === "response.output_text.delta") controller.enqueue(encoder.encode(ev.delta));
               }
             } catch (e) {
-              console.error("chat error", e instanceof GatewayError ? e.code : e);
+              console.error("chat error", e instanceof GatewayError ? e.code : String(e));
               controller.enqueue(encoder.encode("\n\n⚠️ Sorry, something went wrong. Please try again."));
             }
             controller.close();
